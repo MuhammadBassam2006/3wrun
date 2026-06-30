@@ -1,0 +1,34 @@
+[project]
+name = "threewrun"
+version = "0.1.0"
+description = "A minimal Hermes-inspired personal-agent framework: multi-platform gateway, persistent memory, auto-skills, subagents + Python RPC, model routing, and cron scheduling. Claude only."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.40",
+]
+
+[project.optional-dependencies]
+# Telegram connector. Without it, the Telegram connector logs "disabled" and is skipped.
+telegram = ["python-telegram-bot>=21"]
+# croniter gives robust cron parsing for the scheduler; without it we fall back to a small built-in matcher.
+cron = ["croniter>=2"]
+# Discord connector. Without it, the Discord connector logs "disabled" and is skipped.
+discord = ["discord.py>=2.4"]
+
+[project.scripts]
+"3wrun" = "threewrun.cli:main"
+threewrun = "threewrun.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = [
+    "threewrun",
+    "threewrun.core",
+    "threewrun.memory",
+    "threewrun.gateway",
+    "threewrun.scheduler",
+]

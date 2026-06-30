@@ -1,0 +1,21 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# runtime / local state (regenerated on run)
+logs/
+.claude/scheduled_tasks.lock
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# personal business strategy docs — not part of the public framework
+NICHE_RESEARCH_REPORT_DEEP.md
+NICHE_RESEARCH_TASK_DEEP.md
+leadgen/LEAD_INTENT_SYSTEM.md

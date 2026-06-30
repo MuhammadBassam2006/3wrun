@@ -1,0 +1,7 @@
+# uv was unavailable in the build environment, so this is the venv/pip fallback.
+# Install with:  py -m venv .venv && .venv\Scripts\python -m pip install -r requirements.txt
+anthropic>=0.40
+# Optional — uncomment to enable the matching feature:
+# python-telegram-bot>=21   # Telegram connector
+# croniter>=2               # robust cron parsing in the scheduler
+discord.py>=2.4            # Discord connector (installed; without it the connector logs "disabled")
